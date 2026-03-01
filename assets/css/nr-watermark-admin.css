@@ -1,0 +1,17 @@
+.nr-watermark-preview {
+    border: 1px solid #ccd0d4;
+    background: #fff;
+    padding: 12px;
+    min-height: 120px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 220px;
+    margin-bottom: 12px;
+}
+
+.nr-watermark-preview img {
+    max-width: 200px;
+    height: auto;
+    display: block;
+}
